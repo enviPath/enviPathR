@@ -11,7 +11,7 @@ with_mock_dir("../httptest/login", {
         
         expect_error(
             epLogin("wrong_user", "wrong_pass"),
-            "Authentication failed. Please check your username and password.",
+            "Authentication failed. Please check your credentials.",
             fixed = TRUE
         )
         

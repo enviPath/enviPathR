@@ -11,7 +11,7 @@ with_mock_dir("../httptest/model", {
         
         expect_error(
             epModel("wrong"),
-            "Action failed. Please check that 'smiles' and 'setting' are correct.",
+            "Action failed. Please check that input is correct.",
             fixed = TRUE
         )
         

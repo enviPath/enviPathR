@@ -92,9 +92,9 @@ epLogout <- function(){
     msg <- switch(
         as.character(resp$status_code),
         "401" = "Not authenticated. Please log into enviPath using epLogin.",
-        "403" = "Action failed. Please check that 'smiles' and 'setting' are correct.",
+        "403" = "Action failed. Please check that input is correct.",
         "404" = "Not found. Please check that 'type' and 'pkg' are correct.",
-        "500" = "Authentication failed. Please check your username and password."
+        "500" = "Authentication failed. Please check your credentials."
     )
     # Raise error if status not ok
     if( !is.null(msg) ) stop(msg, call. = FALSE)

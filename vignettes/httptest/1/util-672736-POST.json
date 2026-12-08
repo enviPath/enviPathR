@@ -53,6 +53,32 @@
     ],
     "edges": [
         {
+            "from": 1,
+            "to": [
+                2
+            ],
+            "rule": {
+                "url": "https://envipath.org/package_parallel-rule/af13a678-1d06-402c-ae13-cb00f8830af4",
+                "uuid": "af13a678-1d06-402c-ae13-cb00f8830af4",
+                "name": "bt0029"
+            },
+            "probability": 0.3414634146341463,
+            "multiGenProbability": 0.11659726353361093
+        },
+        {
+            "from": 3,
+            "to": [
+                4
+            ],
+            "rule": {
+                "url": "https://envipath.org/package_parallel-rule/af13a678-1d06-402c-ae13-cb00f8830af4",
+                "uuid": "af13a678-1d06-402c-ae13-cb00f8830af4",
+                "name": "bt0029"
+            },
+            "probability": 0.3414634146341463,
+            "multiGenProbability": 0.03981369974318422
+        },
+        {
             "from": 2,
             "to": [
                 4
@@ -79,6 +105,19 @@
             "multiGenProbability": 0.013594921863526316
         },
         {
+            "from": 6,
+            "to": [
+                9
+            ],
+            "rule": {
+                "url": "https://envipath.org/package_parallel-rule/b7d77873-65b8-4164-9349-b8e7da31dcd6",
+                "uuid": "b7d77873-65b8-4164-9349-b8e7da31dcd6",
+                "name": "bt0049"
+            },
+            "probability": 0.25,
+            "multiGenProbability": 0.003398730465881579
+        },
+        {
             "from": 4,
             "to": [
                 7
@@ -90,58 +129,6 @@
             },
             "probability": 0.25,
             "multiGenProbability": 0.009953424935796054
-        },
-        {
-            "from": 5,
-            "to": [
-                8
-            ],
-            "rule": {
-                "url": "https://envipath.org/package_parallel-rule/f628ec30-7088-4c16-a37b-bb4c313236a9",
-                "uuid": "f628ec30-7088-4c16-a37b-bb4c313236a9",
-                "name": "bt0050"
-            },
-            "probability": 0.875,
-            "multiGenProbability": 0.02550565139797739
-        },
-        {
-            "from": 0,
-            "to": [
-                1
-            ],
-            "rule": {
-                "url": "https://envipath.org/package_parallel-rule/af13a678-1d06-402c-ae13-cb00f8830af4",
-                "uuid": "af13a678-1d06-402c-ae13-cb00f8830af4",
-                "name": "bt0029"
-            },
-            "probability": 0.3414634146341463,
-            "multiGenProbability": 0.3414634146341463
-        },
-        {
-            "from": 3,
-            "to": [
-                4
-            ],
-            "rule": {
-                "url": "https://envipath.org/package_parallel-rule/af13a678-1d06-402c-ae13-cb00f8830af4",
-                "uuid": "af13a678-1d06-402c-ae13-cb00f8830af4",
-                "name": "bt0029"
-            },
-            "probability": 0.3414634146341463,
-            "multiGenProbability": 0.03981369974318422
-        },
-        {
-            "from": 1,
-            "to": [
-                2
-            ],
-            "rule": {
-                "url": "https://envipath.org/package_parallel-rule/af13a678-1d06-402c-ae13-cb00f8830af4",
-                "uuid": "af13a678-1d06-402c-ae13-cb00f8830af4",
-                "name": "bt0029"
-            },
-            "probability": 0.3414634146341463,
-            "multiGenProbability": 0.11659726353361093
         },
         {
             "from": 2,
@@ -157,17 +144,17 @@
             "multiGenProbability": 0.02914931588340273
         },
         {
-            "from": 6,
+            "from": 5,
             "to": [
-                9
+                8
             ],
             "rule": {
-                "url": "https://envipath.org/package_parallel-rule/b7d77873-65b8-4164-9349-b8e7da31dcd6",
-                "uuid": "b7d77873-65b8-4164-9349-b8e7da31dcd6",
-                "name": "bt0049"
+                "url": "https://envipath.org/package_parallel-rule/f628ec30-7088-4c16-a37b-bb4c313236a9",
+                "uuid": "f628ec30-7088-4c16-a37b-bb4c313236a9",
+                "name": "bt0050"
             },
-            "probability": 0.25,
-            "multiGenProbability": 0.003398730465881579
+            "probability": 0.875,
+            "multiGenProbability": 0.02550565139797739
         },
         {
             "from": 1,
@@ -181,6 +168,19 @@
             },
             "probability": 0.3414634146341463,
             "multiGenProbability": 0.11659726353361093
+        },
+        {
+            "from": 0,
+            "to": [
+                1
+            ],
+            "rule": {
+                "url": "https://envipath.org/package_parallel-rule/af13a678-1d06-402c-ae13-cb00f8830af4",
+                "uuid": "af13a678-1d06-402c-ae13-cb00f8830af4",
+                "name": "bt0029"
+            },
+            "probability": 0.3414634146341463,
+            "multiGenProbability": 0.3414634146341463
         }
     ]
 }
